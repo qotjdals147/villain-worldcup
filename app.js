@@ -1,4 +1,4 @@
-/* 32강 빌런 월드컵 — 토너먼트 엔진 (앱팩 스낵 시리즈) */
+/* 32강 월드컵 — 토너먼트 엔진 (앱팩 스낵 시리즈) */
 (function () {
   'use strict';
 
@@ -362,7 +362,7 @@
     lines.push('🏆 ' + r.themeLabel + ' ' + r.size + '강 우승: ' + r.title);
     lines.push('준우승: ' + r.runner);
     if (r.semi.length) lines.push('4강: ' + r.semi.join(', '));
-    lines.push('앱팩 32강 빌런 월드컵 ' + location.origin + '/');
+    lines.push('앱팩 32강 월드컵 ' + location.origin + '/');
     return lines.join('\n');
   }
 
@@ -428,7 +428,7 @@
     g.textAlign = 'left';
     g.fillStyle = '#7A6469';
     g.font = '800 30px ' + body;
-    g.fillText('앱팩 스낵 · 32강 빌런 월드컵', 80, 116);
+    g.fillText('앱팩 스낵 · 32강 월드컵', 80, 116);
 
     g.fillStyle = accent;
     g.font = '800 32px ' + body;
@@ -533,7 +533,7 @@
       var file = new File([blob], 'villain-worldcup-' + safeName(r.title) + '.png', { type: 'image/png' });
       var text = summary(r);
       if (canShareFiles(file)) {
-        return navigator.share({ files: [file], title: '32강 빌런 월드컵 결과', text: text }).then(function () {
+        return navigator.share({ files: [file], title: '32강 월드컵 결과', text: text }).then(function () {
           toast('공유 창을 열었어요');
         }).catch(function (err) {
           if (err && err.name === 'AbortError') return;

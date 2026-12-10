@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""32강 빌런·취향 월드컵 — 주제와 후보 원본.
+"""32강 월드컵 — 주제와 후보 원본.
 
 후보를 추가하려면 THEMES의 해당 주제 items에 {"t": 제목, "d": 설명}을 넣고
 `python3 tools/build.py`를 실행한다. 32개를 넘겨도 되고, 모자라면 그만큼만
@@ -8,7 +8,7 @@
 
 SITE_KEY = "villain-worldcup"
 STORAGE_KEY = "ap_villain_worldcup_v1"
-SITE_NAME = "32강 빌런 월드컵"
+SITE_NAME = "32강 월드컵"
 BASE_URL = "https://villain-worldcup.pages.dev"
 
 # 후보는 실제 커뮤니티(블라인드·인스티즈·네이트판·에타 등)에서 찬반과 공감이
