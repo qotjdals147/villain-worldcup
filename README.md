@@ -1,11 +1,11 @@
 # 32강 월드컵 (villain-worldcup)
 
-앱팩(AppPack) 스낵 시리즈 — 최악의 연애 빌런·직장인 극대노 순간·야식 최강자 세 주제,
+앱팩(AppFac) 스낵 시리즈 — 최악의 연애 빌런·직장인 극대노 순간·야식 최강자 세 주제,
 후보 32개씩 총 96개로 하는 32강(또는 16강) 1:1 토너먼트 웹앱입니다.
 
 - 배포: https://villain-worldcup.pages.dev (Cloudflare Pages, 앱팩 공용 계정)
 - 저장소: `qotjdals147/villain-worldcup` (public)
-- 포탈: https://apppack.pages.dev
+- 포탈: https://appfac.pages.dev
 
 ## 기능
 - 주제 3종 × 후보 32개, 32강(31경기)·16강(15경기) 선택
