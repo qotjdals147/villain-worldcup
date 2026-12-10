@@ -456,28 +456,28 @@
     y += 6;
     wrapLines(g, r.desc, W - 170, 3).forEach(function (ln) { g.fillText(ln, 80, y); y += 44; });
 
-    y = Math.max(y + 26, 900);
+    y = Math.max(y + 34, 720);
     g.strokeStyle = '#F0DCDF'; g.lineWidth = 3;
     g.beginPath(); g.moveTo(80, y); g.lineTo(W - 80, y); g.stroke();
-    y += 60;
+    y += 70;
 
     g.fillStyle = '#7A6469';
     g.font = '800 26px ' + body;
     g.fillText('준우승', 80, y);
     g.fillStyle = '#1E1417';
-    g.font = '800 40px ' + body;
-    g.fillText(wrapLines(g, r.runner, W - 300, 1)[0] || r.runner, 200, y + 2);
-    y += 74;
+    g.font = '800 44px ' + body;
+    g.fillText(wrapLines(g, r.runner, W - 320, 1)[0] || r.runner, 210, y + 2);
+    y += 86;
 
     if (r.semi.length) {
       g.fillStyle = '#7A6469';
       g.font = '800 26px ' + body;
       g.fillText('4강', 80, y);
       g.fillStyle = '#5C4A4F';
-      g.font = '700 34px ' + body;
+      g.font = '700 38px ' + body;
       var semiText = r.semi.slice(0, 4).join(' · ');
-      var semiLines = wrapLines(g, semiText, W - 300, 2);
-      semiLines.forEach(function (ln, i) { g.fillText(ln, 200, y + i * 44); });
+      var semiLines = wrapLines(g, semiText, W - 320, 2);
+      semiLines.forEach(function (ln, i) { g.fillText(ln, 210, y + i * 50); });
     }
 
     g.fillStyle = '#1E1417';
