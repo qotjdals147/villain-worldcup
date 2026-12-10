@@ -208,6 +208,7 @@
 
   function showPlay() {
     setup.hidden = true; result.hidden = true; play.hidden = false;
+    document.body.classList.add('is-playing');
     playTheme.textContent = theme().short;
     renderMatch();
   }
@@ -311,6 +312,7 @@
     var r = lastResult;
     if (!r) { renderSetup(); return; }
     setup.hidden = true; play.hidden = true; result.hidden = false;
+    document.body.classList.remove('is-playing');
 
     $('resultTheme').textContent = r.themeLabel + ' · ' + r.size + '강';
     $('champTitle').textContent = r.title;
@@ -582,6 +584,20 @@
     if (!lastResult) { renderSetup(); return; }
     startGame(lastResult.theme, lastResult.size);
   });
+
+  var helpModal = $('helpModal');
+  if (helpModal) {
+    var helpOpen = $('helpBtn'), helpCloseBtn = $('helpClose');
+    if (helpOpen) helpOpen.addEventListener('click', function () {
+      if (helpModal.showModal) helpModal.showModal(); else helpModal.setAttribute('open', '');
+    });
+    if (helpCloseBtn) helpCloseBtn.addEventListener('click', function () {
+      if (helpModal.close) helpModal.close(); else helpModal.removeAttribute('open');
+    });
+    helpModal.addEventListener('click', function (e) {
+      if (e.target === helpModal && helpModal.close) helpModal.close();
+    });
+  }
 
   document.addEventListener('keydown', function (e) {
     if (play.hidden) return;
